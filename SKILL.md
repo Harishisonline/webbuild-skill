@@ -150,6 +150,26 @@ Keep it short and concrete:
 - **Ask the client** list: every `{{placeholder}}` and assumption
 - Assets still to generate (with ready-to-use prompts), if any
 
+## Companion skills (use them when installed, don't reinvent)
+
+Load the matching skill at each stage when it is available. All of them ship together in the `webbuild` plugin of the harish-skills marketplace; if one is missing, carry on with this skill's own references.
+
+| Stage | Skills to load | When |
+|---|---|---|
+| 1 Brief | `ui-ux-pro-max` | Pick industry-fit palettes, font pairings and UX rules before choosing tokens |
+| 3 Direction | `impeccable`, `taste-skill`, `web-design-guidelines`, `theme-factory` | `impeccable` for layout/type/colour craft; `taste-skill` for company-grade landing pages (its asset library + finish gate); `theme-factory` for a quick coherent theme |
+| 4 Hero, 3D | `threejs-*` (13), `react-three-fiber`, `threejs-webgl`, `spline-interactive`, `blender-web-pipeline`, `lightweight-3d-effects`, `web3d-integration-patterns` | Live scenes, product viewers, GLB pipeline, perf budgets |
+| 4-5 Motion | `gsap-*` (8), `motion-design`, `emil-design-eng`, `animate`, `choreograph`, `apple-design`, `motion-framer`, `react-spring-physics`, `animejs`, `lottie-animations`, `rive-interactive`, `locomotive-scroll`, `scroll-reveal-libraries`, `barba-js` | Decide the motion (motion-design, emil-design-eng, choreograph), then implement (gsap-*, motion-framer, animejs) |
+| 5 Components | `component-registries`, `react-bits`, `shadcn`, `animated-component-libraries`, `modern-web-design`, `echarts` | Search registries before hand-writing; restyle to tokens |
+| 5 React/Next | `react-best-practices`, `react-view-transitions`, `copilotkit-agui` | Performance rules, page transitions, AI-agent UIs |
+| 6 QA | `webapp-testing`, `review-animations`, `break-ui`, `impeccable` (detect) | Real-browser checks, motion review, worst-case data |
+| 7 Ship | `website-security` | Always run its quick check before and after deploy |
+
+Rules:
+- Run a stage's skill before writing that stage's code; cite which skills you used in the final report.
+- For a big build, split the work across parallel subagents (planner, builder, critic, security) when the user wants a team; the critic must review screenshots, not code alone.
+- Free tools first: 21st code retrieval is limited to 2 a day on the free plan, so use the registries in `component-registries` and `react-bits` first.
+
 ## Reference map
 
 | Read | When |
